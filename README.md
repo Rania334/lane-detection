@@ -46,3 +46,7 @@ Based on [simple-lane-detection](https://github.com/kemfic/simple-lane-detection
 I added the lane-centre offset, resolution-independent settings, slope filtering, weighted averaging, temporal
 smoothing, camera input, CSV output and tests. The test videos come from Udacity's
 [CarND-LaneLines-P1](https://github.com/udacity/CarND-LaneLines-P1).
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
